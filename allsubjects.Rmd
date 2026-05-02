@@ -1,0 +1,32 @@
+---
+title: "Math & Science Tutoring"
+description: |
+ From where they are to where they can be—engaging math and science tutoring tailored to your child’s journey.
+
+output: distill::distill_article
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+# Here are some of the courses we can help with:
+| **Math**                                                          | **Science**                                           |
+| ----------------------------------------------------------------- | ----------------------------------------------------- |
+| Grades 1–8 – Mathematics                                          | Grades 1–8 – Science                                  |
+| Grade 9 – Mathematics                                             | Grade 9 – Science                                     |
+| Grade 10 – Principles of Mathematics / Foundations of Mathematics | Grade 10 – Science                                    |
+| Grade 11 – Functions (University)                                 | Grade 11 – Biology                                    |
+| Grade 11 – Functions and Applications (University/College)        | Grade 11 – Chemistry                                  |
+| Grade 11 – Foundations for College Mathematics                    |                                                       |
+| Grade 11 – Mathematics for Work and Everyday Life                 |                                                       |
+| Grade 12 – Advanced Functions                                     | Grade 12 – Biology                                    |
+| Grade 12 – Calculus and Vectors                                   |                                                       |
+| Grade 12 – Mathematics of Data Management                         |                                                       |
+| Grade 12 – Foundations for College Mathematics                    |                                                       |
+| Grade 12 – Mathematics for Work and Everyday Life                 |                                                       |
+| University – Support available *(contact to confirm)*             | University – Support available *(contact to confirm)* |
+
+# Contact us 
+Have questions or ready to get started?  
+[Contact us](mailto:reshaniabaya00@gmail.com?subject=Tutoring%20Inquiry) to book a complimentary consultation.Visit our [pricing page](pricing.html) for bundle rates.

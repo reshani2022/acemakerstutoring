@@ -1,0 +1,30 @@
+---
+title: "Summer Preparation Program"
+description: |
+  A strategic, forward-looking program designed to help students enter the school year with confidence, clarity, and a strong academic foundation.
+#output: distill::distill_article
+output:
+  distill::distill_article:
+    toc: true
+    toc_depth: 3
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+# Our Approach
+Delivered over one month, this program provides a comprehensive foundation in a student’s upcoming high school math or science course. Aligned with the Ontario curriculum, each session is supported by curated worksheets, practice assessments, and targeted instruction—ensuring students begin the semester with clarity, confidence, and a distinct advantage.
+
+# Who it's designed for 
+- Want to get ahead and feel prepared from day one
+- Benefit from building strong foundations
+- Want to reduce stress and perform with confidence
+
+# Pricing
+Visit our [pricing page](pricing.html) for bundle rates.
+[Contact us](mailto:reshaniabaya00@gmail.com?subject=Tutoring%20Inquiry) to learn more or book a complimentary consultation.
+We’ll recommend the most effective plan and tailor it to your child’s goals.
+
+

@@ -1,10 +1,40 @@
 ---
-title: "About this site"
-description: |
-  Some additional details about the website
+title: "About"
+#output: distill::distill_article
+output:
+  distill::distill_article:
+    toc: true
+    toc_depth: 2
+    toc_float: true
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
 ```
+# Meet Reshani
+<img src="head2.jpeg" width="400px" min-width="300px" max-width="300px" />
 
+Hi I'm Reshani, the tutor behind Acemakers Tutoring. I created Acemakers to provide personalized math and science support that meets students where they are and helps them grow with confidence.
+
+With a strong background in science and mathematics, I bring a structured, patient, and supportive approach to every session.
+
+I focus on building strong foundations, improving understanding, and helping students feel more confident in their abilities.
+
+# My Background
+I hold a bachelor's degree in Life Sciences from the University of Waterloo and a Master’s in Biostatistics from the University of Toronto.
+
+I have been working with students since the age of 16, beginning as a swim instructor and camp counselor, where I developed a strong foundation in teaching learners across a range of ages and abilities. During COVID-19, I volunteered with the Peel Big Brothers Big Sisters program, leading virtual mentorship initiatives focused on building confidence, social skills, and self-esteem.
+
+Since 2022, I have provided personalized math and science tutoring, supporting students with diverse learning needs, including ADHD, ADD, autism, and dyslexia. I also volunteer as a math tutor at the Roy McMurtry Youth Centre, supporting incarcerated youth in progressing through their math coursework.
+
+Together, these experiences reflect years of diverse, hands-on work with students, shaping a thoughtful, adaptable approach that prioritizes understanding, confidence, and meaningful academic growth.
+
+# My Approach 
+I believe meaningful learning begins with understanding—not memorization. Each session is tailored to how the student learns best, with a focus on building strong foundations through clear, structured instruction.
+
+Through customized lesson plans, targeted practice, and consistent support, students develop both their skills and the confidence to approach challenges independently.
+
+My goal is to create a learning environment where students feel supported, capable, and comfortable asking questions—so they can build lasting understanding and make meaningful academic progress.
+
+# Get in touch
+[Book](mailto:reshaniabaya00@gmail.com?subject=Tutoring%20Inquiry) a complimentary consultation to determine the best plan for your child.

@@ -1,0 +1,37 @@
+---
+title: "High School Exam Preparation"
+description: |
+  A focused, high-level approach to exam readiness—designed to ensure students walk in prepared, confident, and in control.Available for all math and science courses listed on our website.
+#output: distill::distill_article
+output:
+  distill::distill_article:
+    toc: true
+    toc_depth: 3
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+# Programs
+
+## 1-Week Intensive
+An immersive, high-impact review in the final days before the exam.
+Daily sessions (1–2 hours) provide targeted preparation tailored to maximize performance.
+
+## 2-Week Structured Prep
+A more comprehensive and measured approach.
+Daily 1-hour sessions over two weeks allow for deeper understanding, retention, and steady confidence building.
+
+# What's Included
+- Personalized preparation aligned with the student’s strengths and gaps
+- Strategic focus on high-impact concepts and exam expectations
+- Curated practice and exam-style questions
+- Refined problem-solving strategies and exam techniques
+- Consistent guidance to build clarity, focus, and confidence
+
+# Pricing 
+Visit our [pricing page](pricing.html) for bundle rates.
+[Contact us](mailto:reshaniabaya00@gmail.com?subject=Tutoring%20Inquiry) to learn more or book a complimentary consultation.
+We’ll recommend the most effective plan and tailor it to your child’s goals.

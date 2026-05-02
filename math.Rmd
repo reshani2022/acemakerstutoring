@@ -1,0 +1,32 @@
+---
+title: "Math Tutoring"
+description: |
+  We provide personalized math support that meets each student where they are—supporting all learners, including those with learning differences. By adapting to your child’s unique learning style, we help them build confidence, strengthen their skills, and grow at their own pace. Our approach focuses on building real understanding—not just memorization.
+#output: distill::distill_article
+output:
+  distill::distill_article:
+    toc: true
+    toc_depth: 2
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+# Our Approach 
+
+## 1.Personalized Support
+Each session is thoughtfully tailored to your child’s needs, with customized lesson plans, worksheets, and practice tests designed to strengthen their skills and address areas of difficulty—so they can build confidence and truly understand the material.
+
+## 2.Inclusive Learning
+We cultivate a calm, supportive environment where every student feels understood and capable. Through collaboration with parents and educators, and alignment with IEPs and classroom goals, we provide a seamless learning experience that empowers confident progress.
+
+## 3. Confidence First
+Confidence is at the core of our approach. Through thoughtful instruction and a focus on strong foundations, we guide students in developing true understanding—empowering them to approach math with clarity, independence, and lasting self-assurance.
+
+# Pricing
+Sessions are $40/hour. 
+Visit our [pricing page](pricing.html) for discounted bundle rates.
+[Contact us](mailto:reshaniabaya00@gmail.com?subject=Tutoring%20Inquiry) to learn more or book a complimentary consultation.
+Let’s find the right approach for your child.

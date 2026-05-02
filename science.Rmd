@@ -1,0 +1,32 @@
+---
+title: "Science Tutoring"
+description: |
+  We meet students where they are, providing personalized science support that adapts to their learning style. Whether your child needs help understanding core concepts or wants to strengthen their skills, our approach focuses on building clarity, confidence, and deeper understanding.
+#output: distill::distill_article
+output:
+  distill::distill_article:
+    toc: true
+    toc_depth: 2
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+# Our Approach
+
+## 1. Personalized Support
+Each session is thoughtfully tailored to your child’s needs, with customized lesson plans, worksheets, and practice assessments designed to strengthen their understanding and target areas of difficulty—so they can make meaningful progress with confidence.
+
+## 2. Inclusive Learning
+We create a calm, supportive environment where every student feels understood and capable. Through collaboration with parents and educators, and alignment with IEPs and classroom goals, we provide a seamless learning experience that empowers confident progress.
+
+## 3. Confidence First
+Confidence is at the core of our approach. By simplifying complex concepts and reinforcing strong foundations, we help students develop true understanding—so they can approach science with clarity, independence, and self-assurance.
+
+# Pricing
+Sessions are $40/hour. 
+Visit our [pricing page](pricing.html) for discounted bundle rates.
+[Contact us](mailto:reshaniabaya00@gmail.com?subject=Tutoring%20Inquiry) to learn more or book a complimentary consultation.
+Let’s find the right approach for your child.

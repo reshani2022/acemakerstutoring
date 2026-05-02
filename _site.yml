@@ -3,10 +3,28 @@ title: "Acemakers Tutoring"
 description: |
   Acemakers Tutoring
 output_dir: "docs"
+theme: tutoringtheme.css
 navbar:
   right:
+    - text: "Contact Us"
+      href: mailto:reshaniabaya00@gmail.com
     - text: "Home"
       href: index.html
     - text: "About"
       href: about.html
+    - text: "Subjects"
+      menu:
+        - text: "All subjects"
+          href: allsubjects.html
+        - text: "Science Tutoring"
+          href: science.html
+        - text: "Math Tutoring"
+          href: math.html
+        - text: "Exam Prep"
+          href: exam.html
+        - text: "Prep Course"
+          href: prep.html
+    - text: "Pricing"
+      href: pricing.html 
+    
 output: distill::distill_article

@@ -1,0 +1,47 @@
+---
+title: "Pricing"
+description: |
+  Clear, transparent options designed to support your child’s success. Book a complimentary consultation to determine the best plan for your child.
+#output: distill::distill_article
+output:
+  distill::distill_article:
+    toc: true
+    toc_depth: 2
+    toc_float: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+# Math and Science tutoring
+
+| Package              | Sessions | Total Price | Savings  |
+| -------------------- | -------- | ----------- | -------- |
+| **Single Session**   | 1        | $40         | —        |
+| **Starter Package**  | 5        | $190        | Save $10 |
+| **Standard Package** | 10       | $360        | Save $50 |
+
+
+Sessions are flexible and can be scheduled based on your child's availability.
+
+# High School Exam Prep 
+| Program                    | Structure   | Schedule                   | Price         |
+| -------------------------- | ----------- | -------------------------- | ------------------ |
+| **1-Week Intensive**       | 7 sessions  | Flexible (1–2 hrs/session) | Starting from $280 |
+| **2-Week Structured**      | 14 sessions | Consistent (1 hr/session)  | Starting from $560 |
+
+
+Session length (1–2 hours) is tailored based on the student’s needs and course.
+
+# Summer Prep Course
+| Program                | Structure             | Price         |
+| ---------------------- | --------------------- | ------------------ |
+| **Standard Prep**      | 12 sessions (3x/week) | Starting from $480 |
+| **Comprehensive Prep** | 16 sessions (4x/week) | Starting from $640 |
+
+Session length (1–1.5 hours) is tailored based on the student’s needs and course.
+
+# Contact us 
+Have questions or ready to get started?  
+[Contact us](mailto:reshaniabaya00@gmail.com?subject=Tutoring%20Inquiry) to book a complimentary consultation.
